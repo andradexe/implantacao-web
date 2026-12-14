@@ -1,0 +1,16 @@
+DATACAIXA IMPLANTAÇÕES — VERSÃO DEMONSTRATIVA
+
+Esta entrega publica somente o frontend. O login é automático e as chamadas à API foram substituídas por respostas simuladas em memória, usando dados fictícios de demonstração.
+
+- Não é necessário publicar o backend.
+- Não é necessário configurar PostgreSQL/Neon.
+- Nenhuma operação é enviada ao banco de dados.
+- Cadastros, alterações e exclusões são temporários e são perdidos ao recarregar a página.
+- Esta versão não deve ser usada para operação real nem para armazenar dados de clientes.
+
+Publicação na Vercel:
+Root Directory: frontend (ou a pasta frontend, caso envie somente o conteúdo desta pasta)
+Framework Preset: Vite
+Build Command: npm run build
+Output Directory: dist
+Install Command: npm install
